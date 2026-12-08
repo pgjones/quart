@@ -45,7 +45,7 @@ you come across an issue, or have a feature request please open an
 `issue <https://github.com/pallets/quart/issues>`_.If you want to
 contribute a fix or the feature-implementation please do (typo fixes
 welcome), by proposing a `merge request
-<https://github.com/pallets/quart/merge_requests>`_. If you want to
+<https://github.com/pgjones/quart/pulls>`_. If you want to
 ask for help try `on discord <https://discord.gg/pallets>`_.
 
 .. note::

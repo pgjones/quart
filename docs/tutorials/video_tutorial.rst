@@ -9,7 +9,7 @@ serve a video directly, and via chunked responses.
 This tutorial is meant to serve as an introduction to serving large
 files with conditional responses in Quart. If you want to skip to the
 end the code is on `Github
-<https://github.com/pgjones/quart/example/video>`_.
+<https://github.com/pgjones/quart/tree/main/examples/video>`_.
 
 1: Creating the project
 -----------------------
